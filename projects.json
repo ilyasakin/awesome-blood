@@ -84,7 +84,15 @@
       "subcategory": "Command Line",
       "url": "https://github.com/ilyasakin/bloodkit",
       "image": "https://raw.githubusercontent.com/ilyasakin/bloodkit/HEAD/docs/assets/bloodkit-icon.png",
-      "description": "A sandboxed Bash shell with an in-memory filesystem, for running scripts without touching the host. Try it at ilyasakin.dev/bloodkit."
+      "description": "A sandboxed Bash shell with an in-memory filesystem, for running scripts without touching the host. Available on npm, PyPI, NuGet, Homebrew, and at ilyasakin.dev/bloodkit."
+    },
+    {
+      "name": "bloodpdf",
+      "category": "Programs",
+      "subcategory": "Command Line",
+      "url": "https://github.com/ilyasakin/bloodpdf",
+      "image": "https://raw.githubusercontent.com/ilyasakin/bloodpdf/HEAD/web/assets/icon.png",
+      "description": "An HTML5 and CSS3 Paged Media to PDF 1.7 engine with TrueType UTF-8 subsetting, inline SVG, native CLI, and zero-import WebAssembly. Available on npm, PyPI, NuGet, Homebrew, and at ilyasakin.dev/bloodpdf."
     },
     {
       "name": "bport",
@@ -280,6 +288,14 @@
       "subcategory": "Developer Tools",
       "url": "https://github.com/mixlayer/bloody-tokens",
       "description": "A terminal chat client and OpenAI-style API server for Qwen models, on the CPU or a Vulkan GPU."
+    },
+    {
+      "name": "bloodywasm-optimizer",
+      "category": "Programs",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/ilyasakin/bloodywasm-optimizer",
+      "image": "https://raw.githubusercontent.com/ilyasakin/bloodywasm-optimizer/HEAD/assets/icon.png",
+      "description": "A WebAssembly binary optimizer with a wasm-opt-compatible CLI and self-hosting zero-import WebAssembly build. Available on npm, PyPI, NuGet, Homebrew, and at ilyasakin.dev/bloodywasm-optimizer."
     },
     {
       "name": "bpack",
@@ -669,6 +685,14 @@
       "description": "A port of the Micropolis city simulation that runs 1,000 cities at once in a browser tab, at bloodopolis.vercel.app."
     },
     {
+      "name": "bloodquake",
+      "category": "Programs",
+      "subcategory": "Games",
+      "url": "https://github.com/ilyasakin/bloodquake",
+      "image": "https://raw.githubusercontent.com/ilyasakin/bloodquake/HEAD/docs/assets/bloodquake-icon.png",
+      "description": "A Quake 1 BSP29 and MDL software renderer and engine written from scratch that runs in the terminal or the browser, at ilyasakin.dev/bloodquake."
+    },
+    {
       "name": "Bonk",
       "category": "Programs",
       "subcategory": "Games",
@@ -1029,7 +1053,7 @@
       "category": "Libraries",
       "url": "https://github.com/ilyasakin/bloodywasm",
       "image": "https://raw.githubusercontent.com/ilyasakin/bloodywasm/HEAD/docs/assets/bloodywasm-icon.png",
-      "description": "A WebAssembly 1.0 and WASI Preview 1 runtime, as a command-line tool and a C library. It can also run inside WebAssembly, at ilyasakin.dev/bloodywasm."
+      "description": "A WebAssembly 1.0 and WASI Preview 1 runtime with native CLI, C library, and Wasm-in-Wasm build. Available on npm, PyPI, NuGet, Homebrew, and at ilyasakin.dev/bloodywasm."
     },
     {
       "name": "blu",
